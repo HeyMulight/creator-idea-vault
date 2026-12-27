@@ -2,6 +2,12 @@
 
 把你实际收藏的 X 帖、YouTube、TikTok、文章资料，**连同自己的摘要**放进本地SQLite选题库。自动去重、检索、整理成三类选题角度，并导出可导入Notion的CSV。
 
+![Idea Vault · 02 / Creator tools](.github/overview.svg)
+
+**先试一次**　打开示例选题库，搜索「剪辑」，从一个标题回到对应来源。自己导入时记得附上摘要，单独一个链接没有正文。
+
+[示例选题库](docs/sample-idea-vault.md) · [空白模板](examples/blank-template.csv)
+
 ## Windows 10 一分钟体验
 
 1. 安装 Python 3.10+，下载 ZIP 解压。
@@ -27,4 +33,8 @@ python -m unittest discover -s tests -v
 
 **Grok Bot 接法**：有账号授权的Bot可以代为整理你提供的链接摘要并输出标准CSV；本地脚本负责去重、分类和导出。机器人不能执行本地代码时，仍可遵循SKILL.md手工整理。
 
-默认无网络请求，无账号授权，无API Key。MIT · [@0xMulight](https://github.com/0xMulight)
+默认无网络请求，无账号授权，无API Key。MIT · [@HeyMulight](https://github.com/HeyMulight)
+
+---
+
+**创作者工具**　[风格手册](https://github.com/HeyMulight/creator-style-brain) · [脚本教练](https://github.com/HeyMulight/creator-script-coach) · [视频制作](https://github.com/HeyMulight/creator-video-studio) · [数据复盘](https://github.com/HeyMulight/creator-growth-analyst)
